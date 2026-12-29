@@ -1,6 +1,6 @@
 cask "kurocat" do
-  version "5.2.9"
-  sha256 "6a3e74461ee7fc9774665165405aa4848d090a3876257c453be51b4b901b0a9f"
+  version "5.3.0"
+  sha256 "81c1f04dd81d6c8cf467cc4b0152467a8b4dd959c8fbb55103cd359557edcc4b"
 
   url "https://github.com/qianyiai/KuroCat/releases/download/v#{version}/KuroCat-v#{version}-macos-universal.dmg"
   name "KuroCat"
